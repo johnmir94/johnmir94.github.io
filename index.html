@@ -73,6 +73,15 @@ footer b{display:block;color:var(--ink);font:700 18px "Schibsted Grotesk",sans-s
   .top .wrap{height:auto;padding-top:12px;padding-bottom:12px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.project-grid .card{padding:24px}
+.project-grid .card h3{font-size:22px}
+.featured-projects .card{padding:clamp(24px,4vw,36px);border-top:3px solid var(--accent)}
+.featured-projects .card h3{font-size:clamp(28px,3.8vw,40px)}
+.featured-projects .links a:first-child{color:var(--accent)}
+.project-type{display:block;color:var(--muted);font-size:14px;font-weight:500;margin-bottom:12px}
+#projects .links{flex-wrap:wrap;gap:8px 18px}
+@media (max-width:760px){.project-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -180,23 +189,43 @@ footer b{display:block;color:var(--ink);font:700 18px "Schibsted Grotesk",sans-s
 
   <div class="wrap">
     <section id="projects" aria-labelledby="work-h">
-      <h2 id="work-h">Interactive tools.</h2>
-      <p class="sub">Two projects built as working tools. Each repository has the code and a description of what it does.</p>
-      <div class="cards">
+      <h2 id="work-h">Selected projects</h2>
+      <p class="sub">Tools for launching technical products, explaining buyer trade-offs, and connecting product claims to evidence.</p>
+      <div class="cards featured-projects">
         <article class="card">
-          <div class="badge"><b>I</b>Simulation</div>
-          <h3>Identity Decision Lab</h3>
-          <p>An interactive simulator for the trade-offs between customer approvals, fraud exposure and review costs, using synthetic data. Editable business briefs speak to risk, growth and finance buyers.</p>
-          <div class="links"><a href="https://github.com/johnmir94/identity-decision-lab" target="_blank" rel="noopener">GitHub ↗</a></div>
+          <span class="project-type">Go-to-market planning</span>
+          <h3>Launchcraft</h3>
+          <p>Turn one product brief into positioning, a launch schedule, sales materials, an email sequence, a demo script, and a measurement plan.</p>
+          <div class="links"><a href="https://github.com/johnmir94/launchcraft#readme" aria-label="Explore Launchcraft on GitHub">Explore Launchcraft</a></div>
         </article>
         <article class="card">
-          <div class="badge"><b>L</b>Planning tool</div>
-          <h3>Launchcraft</h3>
-          <p>Define your audience, capabilities, objectives, timeline and resources. Launchcraft helps you create and edit positioning, a launch schedule, sales materials, email sequences, a demo script and a measurement plan.</p>
-          <div class="links"><a href="https://github.com/johnmir94/launchcraft" target="_blank" rel="noopener">GitHub ↗</a></div>
+          <span class="project-type">Identity risk simulation</span>
+          <h3>Identity Decision Lab</h3>
+          <p>Compare two identity-risk policies on the same synthetic cohort. See how the thresholds affect legitimate approvals, fraud losses, and manual review, then export a buyer brief.</p>
+          <div class="links"><a href="https://github.com/johnmir94/identity-decision-lab#readme" aria-label="Explore Identity Decision Lab on GitHub">Explore Identity Decision Lab</a></div>
         </article>
       </div>
-      <p class="more"><a href="https://github.com/johnmir94?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub ↗</a></p>
+      <div class="project-grid">
+        <article class="card">
+          <span class="project-type">AI governance messaging</span>
+          <h3>Proofdesk</h3>
+          <p>Review buyer-facing claims against their evidence, record the approved wording and its limits, and export a sales handoff.</p>
+          <div class="links"><a href="https://johnmir94.github.io/proofdesk/" aria-label="Open the Proofdesk demo">Live demo</a><a href="https://github.com/johnmir94/proofdesk#readme" aria-label="View Proofdesk on GitHub">GitHub</a></div>
+        </article>
+        <article class="card">
+          <span class="project-type">Analyst relations · Python</span>
+          <h3>Analyst Evidence Coverage</h3>
+          <p>Map analyst briefing questions to current evidence. A Markdown report flags expired or missing proof and identifies who owns each follow-up.</p>
+          <div class="links"><a href="https://github.com/johnmir94/analyst-evidence-coverage#readme" aria-label="View Analyst Evidence Coverage on GitHub">GitHub</a></div>
+        </article>
+        <article class="card">
+          <span class="project-type">Sales enablement</span>
+          <h3>Governance Demo Builder</h3>
+          <p>Turn buyer questions into a timed walkthrough. Pair each product action with a proof point and check whether the runbook fits the meeting.</p>
+          <div class="links"><a href="https://github.com/johnmir94/governance-demo-builder#readme" aria-label="View Governance Demo Builder on GitHub">GitHub</a></div>
+        </article>
+      </div>
+      <p class="more"><a href="https://github.com/johnmir94?tab=repositories">See all repositories on GitHub</a></p>
     </section>
   </div>
 
