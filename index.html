@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics for the production portfolio only -->
+<script>
+if (/^(www\.)?(johnmirandamarketing\.com|johnmiranda\.xyz)$/.test(location.hostname)) {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', 'G-NRENTFVZQ4');
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-NRENTFVZQ4';
+  document.head.appendChild(tag);
+}
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>John Miranda — Product Marketing &amp; Go-to-Market</title>
