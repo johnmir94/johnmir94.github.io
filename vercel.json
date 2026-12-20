@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    {
+      "source": "/ig",
+      "destination": "https://www.johnmirandamarketing.com/?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+      "permanent": false
+    },
+    {
+      "source": "/story",
+      "destination": "https://www.johnmirandamarketing.com/?utm_source=instagram&utm_medium=social&utm_campaign=stories",
+      "permanent": false
+    },
+    {
+      "source": "/li",
+      "destination": "https://www.johnmirandamarketing.com/?utm_source=linkedin&utm_medium=social&utm_campaign=profile",
+      "permanent": false
+    },
+    {
+      "source": "/email",
+      "destination": "https://www.johnmirandamarketing.com/?utm_source=email&utm_medium=email&utm_campaign=signature",
+      "permanent": false
+    }
+  ]
+}
